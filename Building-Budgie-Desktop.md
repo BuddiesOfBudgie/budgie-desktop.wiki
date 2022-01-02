@@ -43,12 +43,6 @@ sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc
 sudo apt build-dep budgie-desktop
 ```
 
-### Install build dependencies on Arch Linux
-
-```bash
-sudo pacman -Sy budgie-screensaver gobject-introspection intltool meson sassc vala
-```
-
 The manual method for dependency installation is:
 
 ```
@@ -56,6 +50,12 @@ sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsser
 ```
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
+
+### Install build dependencies on Arch Linux
+
+```bash
+sudo pacman -Sy budgie-screensaver gobject-introspection intltool meson sassc vala
+```
 
 ### Install build dependencies on Fedora
 
