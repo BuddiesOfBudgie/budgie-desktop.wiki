@@ -54,7 +54,7 @@ Note - mutter library versions will vary depending upon the version of libmutter
 ### Install build dependencies on Arch Linux
 
 ```bash
-sudo pacman -S budgie-screensaver gobject-introspection intltool meson sassc vala
+sudo pacman -S budgie-screensaver gnome-bluetooth gnome-menus gnome-session gnome-settings-daemon gobject-introspection intltool meson sassc vala
 ```
 
 ### Install build dependencies on Fedora
