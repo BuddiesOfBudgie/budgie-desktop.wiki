@@ -4,22 +4,22 @@ budgie-desktop has a number of build dependencies that must be present before at
 
 - accountsservice >= 0.6.40
 - alsa-lib >= 1.1.0
-- gio-2.0 >= 2.62.0
-- gio-unix-2.0 >= 2.62.0
-- gnome-bluetooth-1.0 >= 3.24.0
-- gnome-desktop-3.0 >= 3.24.0
-- gnome-settings-daemon >= 3.24.0
-- gobject-2.0 >= 2.62.0
-- gobject-introspection-1.0 >= 1.62.0
+- gio-2.0 >= 2.64.0
+- gio-unix-2.0 >= 2.64.0
+- gnome-bluetooth-1.0 >= 3.34.0
+- gnome-desktop-3.0 >= 41.0
+- gnome-settings-daemon >= 41.0
+- gobject-2.0 >= 2.64.0
+- gobject-introspection-1.0 >= 1.64.0
 - gtk+-3.0 >= 3.24.0
 - ibus-1.0 >= 1.5.10
 - libgnome-menu-3.0 >= 3.10.3
 - libnotify >= 0.7
-- libpeas-gtk-1.0 >= 1.24.0
+- libpeas-gtk-1.0 >= 1.26.0
 - libpulse >= 2
-- libwnck >= 3.32.0
+- libwnck >= 3.36.0
 - meson
-- mutter >= 3.24.0
+- mutter >= 41.0
 - polkit-agent-1 >= 0.110
 - polkit-gobject-1 >= 0.110
 - upower-glib >= 0.99.0
@@ -29,7 +29,7 @@ And:
 
 - gtk-doc (For documentation building from git only)
 - sassc (to build theming)
-- vala >= 0.46.0
+- vala >= 0.52.0
 
 ### Install build dependencies on Solus
 
