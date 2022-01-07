@@ -39,15 +39,19 @@ sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc
 
 ### Install build dependencies on Debian & Ubuntu
 
-```bash
-sudo apt build-dep budgie-desktop
-```
+    bash
+    sudo apt install build-essential git
 
+Enable software sources in your apt sources list then install the dependencies
+    
+    sudo apt build-dep budgie-desktop
+
+   
 The manual method for dependency installation is:
 
-```
-sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-6-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
-```
+    sudo apt install build-essential git
+    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-9-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
 
@@ -89,10 +93,10 @@ meson --prefix /usr --libdir /usr/lib64 --sysconfdir /etc -Dwith-stateless=true 
 ```
 ### Debian & Ubuntu
 
-```bash
-cd budgie-desktop
-meson build --prefix=/usr --libdir=/usr/lib
-```
+    bash
+    cd budgie-desktop
+    meson build --prefix=/usr --libdir=/usr/lib -Dwith-gnome-screensaver=true
+
 
 ### All other distributions
 
