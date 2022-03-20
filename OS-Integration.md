@@ -13,7 +13,7 @@ This includes for settings such as the default Desktop "view" implementation use
 In order to override the default panel layout, you should provide your own  `panel.ini` in the system-wide vendor directory:
 
 ```bash
-$(datadir)/budgie-desktop/panel.ini`
+$(datadir)/budgie-desktop/panel.ini
 ```
 
 Note that the system configuration directory is the domain of the system administrator, and you should not ship a `panel.ini` in this location. This location is:
