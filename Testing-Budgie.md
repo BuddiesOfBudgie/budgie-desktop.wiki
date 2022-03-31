@@ -14,6 +14,11 @@ https://launchpad.net/~ubuntubudgie-dev/+archive/ubuntu/budgie-desktop-test
     sudo apt-get update
     reboot --
 
+To remove the PPA and return to the distro provided package
+
+    sudo ppa-purge ppa:ubuntubudgie-dev/budgie-desktop-test
+    reboot --
+
 ## Arch 
 
 TBD
