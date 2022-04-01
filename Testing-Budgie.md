@@ -21,4 +21,4 @@ To remove the PPA and return to the distro provided package
 
 ## Arch 
 
-TBD
+Arch Linux typically has the latest stable version in the Community repository. You can test with the latest git master of Budgie by installing the `budgie-desktop-git` AUR package using an AUR helper like [yay](https://github.com/Jguer/yay) or [paru](https://github.com/Morganamilo/paru). Make sure to update your system before installing `budgie-desktop-git`, and reinstall the official `budgie-desktop` package once you have finished testing.
