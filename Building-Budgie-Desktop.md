@@ -50,8 +50,7 @@ Enable software sources in your apt sources list then install the dependencies
 The manual method for dependency installation is:
 
     sudo apt install build-essential git
-    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-9-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
-
+    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-10-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
 
@@ -76,7 +75,7 @@ sudo equo i dev-util/re2c dev-libs/libsass dev-lang/sassc dev-util/intltool dev-
 ## Cloning the repository
 
 ```bash
-git clone https://github.com/solus-project/budgie-desktop.git
+git clone https://github.com/buddiesofbudgie/budgie-desktop.git
 cd budgie-desktop
 git submodule update --init
 ```
