@@ -4,6 +4,7 @@ budgie-desktop has a number of build dependencies that must be present before at
 
 - accountsservice >= 0.6.40
 - alsa-lib >= 1.1.0
+- budgie-screensaver (or gnome-screensaver on Debian / Ubuntu)
 - gio-2.0 >= 2.64.0
 - gio-unix-2.0 >= 2.64.0
 - gnome-bluetooth-1.0 >= 3.34.0
@@ -31,6 +32,8 @@ And:
 - sassc (to build theming)
 - vala >= 0.52.0
 
+**Please ensure you install budgie-screensaver before configuration. If you are on a Debian-based system, ensure you are install gnome-screensaver.**
+
 ### Install build dependencies on Solus
 
 ```bash
@@ -39,18 +42,22 @@ sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc
 
 ### Install build dependencies on Debian & Ubuntu
 
-    bash
-    sudo apt install build-essential git
+```bash
+sudo apt install build-essential git
+```
 
 Enable software sources in your apt sources list then install the dependencies
     
-    sudo apt build-dep budgie-desktop
-
+```bash
+sudo apt build-dep budgie-desktop
+```
    
 The manual method for dependency installation is:
 
+```bash
     sudo apt install build-essential git
     sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-10-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+```
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
 
@@ -63,7 +70,7 @@ sudo pacman -S budgie-screensaver gnome-bluetooth gnome-menus gnome-session gnom
 ### Install build dependencies on Fedora
 
 ```bash
-sudo dnf install accountsservice-devel git glib2-devel gnome-bluetooth-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libX11-devel libXtst-devel libnotify-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala alsa-lib-devel
+sudo dnf install accountsservice-devel alsa-lib-devel desktop-file-utils gettext git glib2-devel gnome-bluetooth3.34-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libX11-devel libXtst-devel libgee-devel libnotify-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala
 ```
 
 ### Install build dependencies on Sabayon
@@ -90,12 +97,13 @@ Solus has special requirements and mandates the use of stateless XDG paths, as w
 cd budgie-desktop
 meson --prefix /usr --libdir /usr/lib64 --sysconfdir /etc -Dwith-stateless=true build --buildtype plain
 ```
+
 ### Debian & Ubuntu
 
-    bash
-    cd budgie-desktop
-    meson build --prefix=/usr --libdir=/usr/lib -Dwith-gnome-screensaver=true
-
+```bash
+cd budgie-desktop
+meson build --prefix=/usr --libdir=/usr/lib -Dwith-gnome-screensaver=true
+```
 
 ### All other distributions
 
