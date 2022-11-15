@@ -1,4 +1,4 @@
-Budgie Desktop is officially supported and available through the Fedora repositories. No use of COPR or other third-party repos is required to get the official Budgie Desktop experience.
+Budgie Desktop is officially supported and available through the Fedora repositories as of Fedora 37 and later releases. No use of COPR or other third-party repos is required to get the official Budgie Desktop experience.
 
 If you have problems with the packaging of Budgie Desktop under Fedora, **file them on the [Red Hat issue tracker](https://bugzilla.redhat.com)** so they are able to be more easily assigned and tracked. If you have an issue with Budgie Desktop itself, it should be filed on our issue tracker.
 
