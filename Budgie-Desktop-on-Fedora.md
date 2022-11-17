@@ -19,7 +19,7 @@ To get Budgie Desktop, run `sudo dnf install budgie-desktop`. This package will 
 
 If you wish to remove GNOME Shell and GDM, follow the instructions below after switching over to Budgie Desktop. These steps will uninstall some of the "GNOME Stack" that will not be necessary under Budgie, as well as switches over your display manager. Do not be alarmed if during the removal of GDM and GNOME Shell that you are logged out or need to "hard reboot".
 
-1. `sudo systemctl enable lightdm`
+1. `sudo systemctl -f enable lightdm`
 2. `sudo dnf remove --setopt protected_packages= gnome-control-center gnome-shell gdm`
 
 ## Iconography and Theming
