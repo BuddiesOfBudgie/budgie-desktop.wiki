@@ -5,6 +5,7 @@ budgie-desktop has a number of build dependencies that must be present before at
 - accountsservice >= 0.6.40
 - alsa-lib >= 1.1.0
 - budgie-screensaver (or gnome-screensaver on Debian / Ubuntu)
+- gee-0.8 >= 0.20.0
 - gio-2.0 >= 2.64.0
 - gio-unix-2.0 >= 2.64.0
 - gnome-bluetooth-1.0 >= 3.34.0
@@ -37,7 +38,7 @@ And:
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala ccache -c system.devel
+sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgee-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala ccache -c system.devel
 ```
 
 ### Install build dependencies on Debian & Ubuntu
@@ -56,7 +57,7 @@ The manual method for dependency installation is:
 
 ```bash
     sudo apt install build-essential git
-    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-11-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgee-0.8-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-11-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
 ```
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
