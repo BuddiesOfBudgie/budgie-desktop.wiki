@@ -35,6 +35,14 @@ And:
 
 **Please ensure you install budgie-screensaver before configuration. If you are on a Debian-based system, ensure you are install gnome-screensaver.**
 
+## Run-time dependencies
+
+budgie-desktop requires/recommends the following to be installed:
+
+ - zenity (to display mutter based dialogs)
+ - dconf-cli (to handle resetting of dconf)
+ - xdotool (lock keys applet)
+
 ### Install build dependencies on Solus
 
 ```bash
