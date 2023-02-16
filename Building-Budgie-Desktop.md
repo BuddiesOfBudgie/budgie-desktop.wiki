@@ -13,8 +13,10 @@ budgie-desktop has a number of build dependencies that must be present before at
 - gnome-settings-daemon >= 41.0
 - gobject-2.0 >= 2.64.0
 - gobject-introspection-1.0 >= 1.64.0
+- gstreamer-1.0
 - gtk+-3.0 >= 3.24.0
 - ibus-1.0 >= 1.5.10
+- libcanberra-devel
 - libgnome-menu-3.0 >= 3.10.3
 - libnotify >= 0.7
 - libpeas-gtk-1.0 >= 1.26.0
@@ -46,7 +48,7 @@ budgie-desktop requires/recommends the following to be installed:
 ### Install build dependencies on Solus
 
 ```bash
-sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel ibus-devel libgee-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala ccache -c system.devel
+sudo eopkg it accountsservice-devel alsa-lib-devel gnome-bluetooth-devel gtk-doc gnome-settings-daemon-devel gstreamer-1.0-devel ibus-devel libcanberra-devel libgee-devel libgnome-desktop-devel libgnome-menus-devel libnotify-devel libpeas-devel libwnck-devel mutter-devel pulseaudio-devel sassc upower-devel vala ccache -c system.devel
 ```
 
 ### Install build dependencies on Debian & Ubuntu
@@ -65,7 +67,7 @@ The manual method for dependency installation is:
 
 ```bash
     sudo apt install build-essential git
-    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libgee-0.8-dev libgnome-menu-3-dev libgtk-3-dev libibus-1.0-dev libmutter-11-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
+    sudo apt install gnome-settings-daemon-dev gtk-doc-tools intltool libaccountsservice-dev libasound2-dev libgnome-bluetooth-dev libgnome-desktop-3-dev libcanberra-dev libgee-0.8-dev libgnome-menu-3-dev libgstreamer1.0-dev libgtk-3-dev libibus-1.0-dev libmutter-11-dev libpeas-dev libpolkit-agent-1-dev libpulse-dev libupower-glib-dev libwnck-3-dev meson ninja-build sassc uuid-dev valac
 ```
 
 Note - mutter library versions will vary depending upon the version of libmutter your are targeting
@@ -79,7 +81,7 @@ sudo pacman -S budgie-screensaver gnome-bluetooth gnome-menus gnome-session gnom
 ### Install build dependencies on Fedora
 
 ```bash
-sudo dnf install accountsservice-devel alsa-lib-devel desktop-file-utils gettext git glib2-devel gnome-bluetooth3.34-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libX11-devel libXtst-devel libgee-devel libnotify-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala
+sudo dnf install accountsservice-devel alsa-lib-devel desktop-file-utils gettext git glib2-devel gnome-bluetooth3.34-libs-devel gnome-desktop3-devel gnome-menus-devel gnome-settings-daemon-devel gobject-introspection-devel gsettings-desktop-schemas-devel gstreamer1-devel gtk-doc gtk3-devel ibus-devel intltool json-glib-devel libcanberra-devel libX11-devel libXtst-devel libgee-devel libnotify-devel libpeas-devel libuuid-devel libwnck3-devel meson mutter-devel polkit-devel pulseaudio-libs-devel sassc upower-devel vala
 ```
 
 ### Install build dependencies on Sabayon
